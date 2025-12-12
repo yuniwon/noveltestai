@@ -1,0 +1,76 @@
+{
+  "mcpServers": {
+    "arxiv": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "arxiv-mcp-server"],
+      "env": {}
+    },
+    "book-series-manager": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "character-development": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/character-server/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "plot-management": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/plot-server/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "world-building": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/world-server/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "writing-production": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/writing-server/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "research-continuity": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/noveltestai/mcp-servers/book-series-mcp/src/research-server/index.js"],
+      "env": {
+        "NODE_ENV": "development",
+        "DATABASE_URL": "postgresql://writer:secure_writing_password_2025@localhost:5432/book_series"
+      }
+    },
+    "knowledge-base": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "kb-mcp-server",
+        "kb-mcp-server",
+        "--embeddings",
+        "/home/user/noveltestai/knowledge_base"
+      ],
+      "env": {}
+    }
+  }
+}
